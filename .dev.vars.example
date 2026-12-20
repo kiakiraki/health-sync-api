@@ -1,0 +1,2 @@
+# Copy to .dev.vars for `wrangler dev`. Not used by tests.
+API_KEY=dev-local-key
