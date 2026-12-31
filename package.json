@@ -14,7 +14,7 @@
 		"typecheck": "tsc --noEmit -p test/tsconfig.json"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-plugin": "^1.13.0",
+		"@cloudflare/vitest-plugin": "^1.13.2",
 		"@eslint/js": "10.0.1",
 		"@typescript/native": "npm:typescript@^7.0.2",
 		"eslint": "10.17.0",
